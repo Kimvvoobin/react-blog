@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+}
+
+.header {
+  padding: 30px;
+  background-color: darkorchid;
+  border-bottom: solid 3px black;
+  font-size: 30px;
+  color: white;
+}
+
+.list {
+  padding: 10px;
+  border: solid 1px black;
+  text-align: center;
+}
